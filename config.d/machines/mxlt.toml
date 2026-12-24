@@ -1,5 +1,8 @@
 [general]
 working_directory = "C:/Users/dparker/"
 
+[font]
+size = 12.5
+
 [terminal]
 shell = "pwsh"
