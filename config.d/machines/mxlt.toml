@@ -1,2 +1,5 @@
+[general]
+working_directory = "C:/Users/dparker/"
+
 [terminal]
 shell = "pwsh"
