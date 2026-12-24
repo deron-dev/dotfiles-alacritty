@@ -1,2 +1,6 @@
 [general]
-import = ["config.d/machine-specific.toml"]
+import = [
+  "./themes/official/themes/gruvbox_darker.toml",
+  "./config.d/machines/this.toml",
+  "./config.d/overrides.toml"
+]
