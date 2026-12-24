@@ -1,0 +1,4 @@
+[submodule "themes/official"]
+	path = themes/official
+	url = git@github.com:alacritty/alacritty-theme.git
+	branch = master
