@@ -9,3 +9,7 @@ size = 12.5
 
 [terminal]
 shell = "pwsh"
+
+[window]
+decorations = "None"
+padding = { x = 5, y = 5 }
